@@ -52,3 +52,4 @@ variable "ami_id" {
   type        = string
   default     = null
 }
+# Valores por defecto pensados para us-east-1
